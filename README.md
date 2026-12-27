@@ -3,7 +3,7 @@
   <img src="assets/title.svg" width="100%" alt="Hi, I’m antonenko-atakava. Full-stack developer">
 </picture>
 
-<img src="assets/tavern.gif" width="100%" alt="Pixel art tavern: a lich with a laptop and a wizard with a staff, with rain, a castle and a dragon outside the window">
+<img src="assets/bar.gif" width="100%" alt="Femme Soule from Drunken Goddess Reflux behind a pixel art bar counter with three shot glasses">
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/h-about-mobile.svg">
